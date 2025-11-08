@@ -1,0 +1,79 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+*.pyo
+*.pyd
+.Python
+.env
+.venv/
+env/
+venv/
+ENV/
+*.log
+
+# --- Environment / API keys ---
+.env
+*.env
+secrets.json
+database.json  # local data storage
+credentials.json
+config.yaml
+config.yml
+
+# --- Streamlit ---
+.streamlit/config.toml  # contains theme config; can recreate manually
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- VSCode / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Cache / temp ---
+.cache/
+__pycache__/
+tmp/
+temp/
+*.tmp
+
+# --- Python bytecode ---
+*.pyc
+*.pyo
+*.pyd
+
+# --- Logs ---
+logs/
+*.log
+
+# --- Build / distribution ---
+build/
+dist/
+*.spec
+
+# --- Jupyter / Notebook checkpoints ---
+.ipynb_checkpoints/
+
+# --- Backup files ---
+*~
+*.bak
+*.orig
+
+# --- Test / coverage ---
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+coverage.xml
+htmlcov/
+.env
+database.json
+.venv/
+__pycache__/
+.streamlit/config.toml
